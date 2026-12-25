@@ -1,6 +1,6 @@
 {
-  "count": 4964,
-  "uniques": 1290,
+  "count": 5912,
+  "uniques": 1469,
   "days": [
     {
       "timestamp": "2026-11-10T00:00:00Z",
@@ -216,6 +216,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 185,
       "uniques": 72
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 256,
+      "uniques": 69
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 692,
+      "uniques": 110
     }
   ]
 }
